@@ -1,4 +1,4 @@
-# v_c0d35
+# vc0d35
 
 A small, static security research site. GitHub Pages serves `index.html` from the root of `main` at [vicnicius.com](https://vicnicius.com).
 
