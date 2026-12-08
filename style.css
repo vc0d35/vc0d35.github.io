@@ -25,19 +25,10 @@ header p { margin-top: 1rem; }
 section { margin-top: 3rem; }
 section > p + p { margin-top: 1rem; }
 
-.muted, dt { color: #a4abb2; }
+.muted { color: #a4abb2; }
 
 a { color: #c9e6d7; text-underline-offset: .2em; }
 a:hover { color: #fff; }
 a:focus-visible { outline: 2px solid #c9e6d7; outline-offset: 3px; }
 
-dl { margin: 1rem 0 1.25rem; }
-dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; padding: .2rem 0; }
-dd { margin: 0; }
-ul { margin: 0 0 1rem; padding-left: 1.35rem; }
-li + li { margin-top: .75rem; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #34383c; }
-
-@media (max-width: 32rem) {
-  dl > div { display: block; margin-bottom: .75rem; }
-}
