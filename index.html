@@ -16,50 +16,81 @@
     </div>
 
     <main class="buffer">
-      <div class="line">
+      <div class="line" data-line="1">
         <span class="line__number" aria-hidden="true">1</span>
         <div class="line__text"><span class="marker" aria-hidden="true"># </span><h1>vc0d35</h1></div>
       </div>
-      <div class="line" aria-hidden="true"><span class="line__number">2</span><span class="line__text">&nbsp;</span></div>
-      <div class="line">
+      <div class="line" data-line="2" aria-hidden="true"><span class="line__number">2</span><span class="line__text">&nbsp;</span></div>
+      <div class="line" data-line="3">
         <span class="line__number" aria-hidden="true">3</span>
         <div class="line__text"><p>Security researcher and product engineer.</p></div>
       </div>
-      <div class="line" aria-hidden="true"><span class="line__number">4</span><span class="line__text">&nbsp;</span></div>
-      <div class="line">
+      <div class="line" data-line="4" aria-hidden="true"><span class="line__number">4</span><span class="line__text">&nbsp;</span></div>
+      <div class="line" data-line="5">
         <span class="line__number" aria-hidden="true">5</span>
         <div class="line__text"><span class="marker" aria-hidden="true">## </span><h2>Immunefi</h2></div>
       </div>
-      <div class="line">
+      <div class="line" data-line="6">
         <span class="line__number" aria-hidden="true">6</span>
         <div class="line__text"><p><span class="label">Total earnings:</span> <strong>$123,987</strong></p></div>
       </div>
-      <div class="line">
+      <div class="line" data-line="7">
         <span class="line__number" aria-hidden="true">7</span>
         <div class="line__text"><p><span class="label">Bug bounty reports:</span> <strong>11</strong>, including 3 critical</p></div>
       </div>
-      <div class="line">
+      <div class="line" data-line="8">
         <span class="line__number" aria-hidden="true">8</span>
         <div class="line__text"><p><span class="label">Audit competition reports:</span> <strong>23</strong>, including 4 critical and 6 high</p></div>
       </div>
-      <div class="line">
+      <div class="line" data-line="9">
         <span class="line__number" aria-hidden="true">9</span>
         <div class="line__text"><p><a href="https://immunefi.com/profile/v_c0d35/">Full Immunefi profile ↗</a></p></div>
       </div>
-      <div class="line" aria-hidden="true"><span class="line__number">10</span><span class="line__text">&nbsp;</span></div>
-      <div class="line">
+      <div class="line" data-line="10" aria-hidden="true"><span class="line__number">10</span><span class="line__text">&nbsp;</span></div>
+      <div class="line" data-line="11">
         <span class="line__number" aria-hidden="true">11</span>
         <nav class="line__text" aria-label="Profiles"><a href="https://github.com/vc0d35">GitHub</a><span class="separator" aria-hidden="true"> / </span><a href="https://x.com/v_c0d35">X</a></nav>
       </div>
-      <div class="line line--current" aria-hidden="true"><span class="line__number">12</span><span class="line__text"><span class="cursor">&nbsp;</span></span></div>
+      <div class="line line--current" data-line="12"><span class="line__number" aria-hidden="true">12</span><div class="line__text"><span class="cursor" aria-hidden="true">&nbsp;</span><input id="scratch" class="scratch" type="text" aria-label="Local scratch line" maxlength="240" autocomplete="off" spellcheck="false" tabindex="-1" readonly></div></div>
       <div class="filler" aria-hidden="true">~<br>~<br>~<br>~<br>~<br>~<br>~<br>~</div>
     </main>
 
-    <footer class="statusline" aria-label="Vim style status line">
-      <span class="statusline__mode">NORMAL</span>
-      <span class="statusline__file">vc0d35.md</span>
-      <span class="statusline__right"><span class="statusline__detail">markdown&nbsp;&nbsp; utf-8&nbsp;&nbsp; </span>12:1&nbsp;&nbsp; 100%</span>
-    </footer>
+    <div class="vim__bottom">
+      <footer class="statusline" aria-label="Vim style status line">
+        <button id="mode-button" class="statusline__mode" type="button" aria-label="Show keyboard help">NORMAL</button>
+        <span class="statusline__file">vc0d35.md</span>
+        <span class="statusline__right"><span class="statusline__detail">markdown&nbsp;&nbsp; utf-8&nbsp;&nbsp; </span><span id="position">12:1</span>&nbsp;&nbsp; 100%</span>
+      </footer>
+      <div class="commandline" role="status" aria-live="polite">
+        <span id="message">Press ? for help</span>
+        <form id="command-form" hidden>
+          <label for="command-input" id="command-prefix">:</label>
+          <input id="command-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Vim command">
+        </form>
+        <span id="command-actions" class="commandline__actions">
+          <button id="command-button" class="commandline__action" type="button" aria-label="Enter command">:</button>
+          <button id="search-button" class="commandline__action" type="button" aria-label="Search page">/</button>
+          <button id="help-button" class="commandline__action" type="button">:help</button>
+        </span>
+      </div>
+    </div>
   </div>
+
+  <dialog id="help" class="help" aria-labelledby="help-title">
+    <h2 id="help-title">vc0d35.md — keyboard help</h2>
+    <ul>
+      <li><kbd>j</kbd> / <kbd>k</kbd> or arrows: move between lines</li>
+      <li><kbd>gg</kbd> / <kbd>G</kbd>: first / last line</li>
+      <li><kbd>/</kbd>: search; <kbd>n</kbd> / <kbd>N</kbd>: next / previous match</li>
+      <li><kbd>Enter</kbd>: open a link on the selected line</li>
+      <li><kbd>i</kbd>: edit the local scratch line; <kbd>Esc</kbd>: return to Normal mode</li>
+      <li><kbd>:w</kbd>: save the scratch line in this browser</li>
+      <li><kbd>:open immunefi</kbd>, <kbd>:open github</kbd>, <kbd>:open x</kbd>: open a profile</li>
+      <li><kbd>:noh</kbd>: clear search highlights</li>
+    </ul>
+    <p>The published profile stays read-only. Scratch text is local to your browser.</p>
+    <button id="close-help" type="button">Close (Esc)</button>
+  </dialog>
+  <script src="/vim.js" defer></script>
 </body>
 </html>
