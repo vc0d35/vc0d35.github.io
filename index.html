@@ -79,14 +79,17 @@
   <dialog id="help" class="help" aria-labelledby="help-title">
     <h2 id="help-title">vc0d35.md — keyboard help</h2>
     <ul>
-      <li><kbd>j</kbd> / <kbd>k</kbd> or arrows: move between lines</li>
-      <li><kbd>gg</kbd> / <kbd>G</kbd>: first / last line</li>
+      <li><kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd>: move; <kbd>w</kbd> / <kbd>b</kbd>: next / previous word</li>
+      <li><kbd>0</kbd> / <kbd>$</kbd>: start / end of line; <kbd>gg</kbd> / <kbd>G</kbd>: first / last line</li>
+      <li>Prefix a count, for example <kbd>3j</kbd>, <kbd>2w</kbd>, or <kbd>2x</kbd></li>
       <li><kbd>/</kbd>: search; <kbd>n</kbd> / <kbd>N</kbd>: next / previous match</li>
       <li><kbd>Enter</kbd>: open a link on the selected line</li>
-      <li><kbd>i</kbd>: edit the local scratch line; <kbd>Esc</kbd>: return to Normal mode</li>
+      <li><kbd>i</kbd> / <kbd>a</kbd> / <kbd>A</kbd>: edit the local scratch line; <kbd>Esc</kbd>: return to Normal mode</li>
+      <li><kbd>x</kbd> / <kbd>dw</kbd> / <kbd>dd</kbd> / <kbd>D</kbd>: delete in scratch; <kbd>u</kbd> / <kbd>Ctrl-r</kbd> (or <kbd>:redo</kbd>): undo / redo</li>
+      <li><kbd>V</kbd>: select lines; <kbd>y</kbd> or <kbd>yy</kbd>: yank; <kbd>p</kbd>: paste in scratch</li>
       <li><kbd>:w</kbd>: save the scratch line in this browser</li>
       <li><kbd>:open immunefi</kbd>, <kbd>:open github</kbd>, <kbd>:open x</kbd>: open a profile</li>
-      <li><kbd>:noh</kbd>: clear search highlights</li>
+      <li><kbd>:noh</kbd>: clear search; <kbd>:set number</kbd>, <kbd>:set relativenumber</kbd>, <kbd>:set nonumber</kbd>: line numbers</li>
     </ul>
     <p>The published profile stays read-only. Scratch text is local to your browser.</p>
     <button id="close-help" type="button">Close (Esc)</button>

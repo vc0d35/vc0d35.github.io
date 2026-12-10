@@ -48,14 +48,14 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .line--current { background: var(--bg-highlight); }
 .line__number { color: var(--gutter); text-align: right; padding-right: 1.35rem; user-select: none; }
 .line--current .line__number { color: var(--blue); }
-.line__text { min-width: 0; max-width: 92ch; padding-right: 1.25rem; overflow-wrap: break-word; }
+.line__text { position: relative; min-width: 0; max-width: 92ch; padding-right: 1.25rem; overflow-wrap: break-word; }
 .line__text p, .line__text h1, .line__text h2 { display: inline; margin: 0; font: inherit; }
 .line__text h1, .line__text h2 { color: var(--blue); font-weight: 700; }
 .marker { color: var(--comment); }
 .label { color: var(--purple); }
 strong { color: var(--green); font-weight: 400; }
 .separator { color: var(--comment); }
-.cursor { display: inline-block; width: .66em; background: var(--fg); vertical-align: -.1em; }
+.cursor { position: absolute; z-index: 1; width: .66em; height: 1.55em; background: var(--fg); opacity: .7; pointer-events: none; }
 .filler { margin-left: 1.35rem; color: var(--gutter); line-height: 1.7; user-select: none; }
 
 .statusline {
@@ -79,6 +79,8 @@ strong { color: var(--green); font-weight: 400; }
 
 .line:not(.line--current):hover { background: #222638; }
 .line--match:not(.line--current) { background: #24293b; }
+.line--visual { background: #283457; }
+.line--visual.line--current { background: #394b70; }
 .scratch {
   width: min(60ch, 100%);
   padding: 0;
@@ -96,6 +98,7 @@ strong { color: var(--green); font-weight: 400; }
 .statusline__mode { border: 0; cursor: pointer; font: inherit; }
 .statusline__mode:focus-visible, .commandline__action:focus-visible { outline: 2px solid var(--fg); outline-offset: -2px; }
 .vim[data-mode="insert"] .statusline__mode { background: var(--green); }
+.vim[data-mode="visual"] .statusline__mode,
 .vim[data-mode="command"] .statusline__mode,
 .vim[data-mode="search"] .statusline__mode { background: var(--purple); }
 .commandline {
